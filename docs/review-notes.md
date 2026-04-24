@@ -6,7 +6,7 @@
 - Building id: `videomemory`.
 - Trust lane: helper-command.
 - Category: Vibe Research.
-- External code in this repository: none.
+- External code in this repository: standalone VideoMemory helper/runtime under `tools/` and `bin/`.
 - Credentials: names and setup expectations only; no secret values.
 - Source snapshot: central BuildingHub manifest plus this package repository's `buildinghub/building.json`.
 

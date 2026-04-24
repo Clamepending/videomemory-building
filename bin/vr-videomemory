@@ -1,0 +1,8 @@
+#!/usr/bin/env node
+
+import { runVideoMemoryCli } from "../tools/vr-videomemory.js";
+
+void runVideoMemoryCli().catch((error) => {
+  process.stderr.write(`vr-videomemory: ${error.message}\n`);
+  process.exit(1);
+});

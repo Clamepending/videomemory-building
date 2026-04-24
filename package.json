@@ -1,0 +1,17 @@
+{
+  "name": "@clamepending/videomemory-building",
+  "version": "0.1.0",
+  "description": "Standalone helper/runtime package for the VideoMemory Vibe Research building.",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./tools/videomemory-service.js": "./tools/videomemory-service.js",
+    "./tools/vr-videomemory.js": "./tools/vr-videomemory.js"
+  },
+  "bin": {
+    "vr-videomemory": "./bin/vr-videomemory"
+  },
+  "scripts": {
+    "test": "node --test --test-concurrency=1 test/*.test.js"
+  }
+}

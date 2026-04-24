@@ -64,7 +64,7 @@
   },
   "access": {
     "label": "vibe-research catalog",
-    "detail": "VideoMemory is mirrored from the Vibe Research building catalog as manifest-only setup metadata."
+    "detail": "VideoMemory keeps its reviewed setup manifest here while the standalone helper/runtime code for the building lives in this package repository."
   },
   "capabilities": [
     {
